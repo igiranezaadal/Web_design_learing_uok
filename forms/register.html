@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page centered">
+  <form class="card" action="#" method="post">
+    <h1>Create an account</h1>
+    <div class="grid">
+      <!-- Row 1: two fields -->
+      <div class="field half">
+        <label for="first">First name</label>
+        <input id="first" name="first" required>
+      </div>
+      <div class="field half">
+        <label for="last">Last name</label>
+        <input id="last" name="last" required>
+      </div>
+
+      <!-- Row 2: one field -->
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+      </div>
+
+      <!-- Row 3: three fields -->
+      <div class="field third">
+        <label for="province">Province</label>
+        <select id="province" name="province">
+          <option>Kigali</option>
+          <option>Northern</option>
+          <option>Southern</option>
+          <option>Eastern</option>
+          <option>Western</option>
+        </select>
+      </div>
+      <div class="field third">
+        <label for="district">District</label>
+        <input id="district" name="district">
+      </div>
+      <div class="field third">
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" placeholder="07xx xxx xxx">
+      </div>
+
+      <!-- Row 4: two fields -->
+      <div class="field half">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" minlength="8" required>
+      </div>
+      <div class="field half">
+        <label for="confirm">Confirm password</label>
+        <input id="confirm" name="confirm" type="password" minlength="8" required>
+      </div>
+
+      <button type="submit">Register</button>
+    </div>
+    <p class="small">Already registered? <a href="login.html">Log in</a></p>
+  </form>
+</body>
+</html>

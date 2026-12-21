@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+  <div class="card wide">
+    <h1>Products</h1>
+    <p class="small">Rows in red have 5 items or fewer in stock and must be reordered.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>Price list and stock, Kigali branch</caption>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Product</th>
+            <th>Category</th>
+            <th class="num">Price (RWF)</th>
+            <th class="num">In stock</th>
+            <th class="num">Stock value (RWF)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td><td>A4 paper, ream</td><td>Paper</td>
+            <td class="num">6,000</td><td class="num">40</td><td class="num">240,000</td>
+          </tr>
+          <tr>
+            <td>2</td><td>Notebook A5</td><td>Paper</td>
+            <td class="num">1,500</td><td class="num">80</td><td class="num">120,000</td>
+          </tr>
+          <tr>
+            <td>3</td><td>Ballpoint pens, box</td><td>Writing</td>
+            <td class="num">2,500</td><td class="num">95</td><td class="num">237,500</td>
+          </tr>
+          <tr class="low">
+            <td>4</td><td>Stapler</td><td>Equipment</td>
+            <td class="num">5,000</td><td class="num">3</td><td class="num">15,000</td>
+          </tr>
+          <tr class="low">
+            <td>5</td><td>Printer ink</td><td>Equipment</td>
+            <td class="num">24,000</td><td class="num">5</td><td class="num">120,000</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="5">Total stock value</td>
+            <td class="num">732,500</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
